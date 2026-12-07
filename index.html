@@ -19,11 +19,9 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#fbf7f4">
+<meta name="theme-color" content="#0a0a0b">
 <link rel="icon" href="img/profile.webp">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Noto+Serif+KR:wght@400;500;600&display=swap">
 <style>
 :root{
   --bg:#0a0a0b;--s1:#111114;--s2:#17171c;--s3:#1f1f26;
@@ -493,111 +491,6 @@ a.vt.img .ext{position:absolute;right:12px;top:10px;width:30px;height:30px;borde
 .ftr .top{grid-template-columns:1.4fr repeat(var(--fc,4),1fr)}
 @media (max-width:960px){.ftr .top{grid-template-columns:repeat(2,1fr)}.ftr .top>div:first-child{grid-column:1/-1}}
 .mnav .mfoot a{display:inline-flex}
-/* ========== 소프트 · 페미닌 · 세련된 테마 (2026-12-07) ========== */
-:root{
-  --bg:#fbf7f4;--s1:#ffffff;--s2:#f6efeb;--s3:#efe4df;
-  --line:rgba(120,72,86,.10);--line2:rgba(120,72,86,.20);
-  --ink:#2e2428;--ink2:#54464b;--sub:#7a6a70;--dim:#a8979d;
-  --pink:#bd7689;--pink2:#d497a7;--pinkA:rgba(189,118,137,.10);--on:#fff;--tint:#f8e9ec;--light:#b06c80;
-  --yellow:#ead8bb;--r:22px;
-  --serif:"Noto Serif KR","Cormorant Garamond",serif;
-  --disp:"Cormorant Garamond","Noto Serif KR",serif;
-  --shadow:0 20px 50px rgba(120,72,86,.13);
-}
-body{background:var(--bg);color:var(--ink)}
-::selection{background:var(--tint);color:var(--ink)}
-.h2,.h3,.hero h1,.phero h1,.feat h3,.dinfo h3,.zz h3,.ctaband h2,.lead,.pillar h3,.qa h3,.tl .ev b,.case .t,.wcard .t{font-family:var(--serif);font-weight:500;letter-spacing:-.025em}
-.h2{font-size:38px;line-height:1.4}
-.eb{font-weight:600;letter-spacing:.3em;font-size:11.5px}
-.logo{font-family:var(--disp);font-weight:600;font-size:21px;letter-spacing:.14em}
-.logo img{border:1.5px solid var(--pink2)}
-.btn{font-weight:600;letter-spacing:.01em}
-.btn-p{background:var(--pink);color:#fff;box-shadow:0 10px 24px rgba(189,118,137,.28)}
-.btn-p:hover{background:#a9677a}
-.btn-g{background:rgba(255,255,255,.75);border-color:var(--line2);color:var(--ink)}
-/* 헤더 */
-.hdr.solid,.hdr.open{background:rgba(251,247,244,.9)}
-.gi>a{color:var(--sub);font-weight:600;font-size:14px;letter-spacing:.14em}
-.gi:hover>a,.gi.on>a{color:var(--ink)}
-.gi>a::after{height:1.5px}
-.megabg{background:#fffaf8;box-shadow:0 20px 40px rgba(120,72,86,.08)}
-.burger i,.burger i::before,.burger i::after{background:var(--ink)}
-.mnav .gt{letter-spacing:.24em}
-/* 서브 상단 */
-.phero{background:var(--s2)}
-.phero .bg{opacity:.55}
-.phero::after{background:linear-gradient(180deg,rgba(251,247,244,.3) 0%,rgba(251,247,244,.15) 40%,var(--bg) 100%),linear-gradient(90deg,rgba(251,247,244,.94),rgba(251,247,244,.25) 72%)}
-.phero h1{font-size:50px}
-.phero p,.hero p{color:var(--ink2)}
-.lnb{background:rgba(251,247,244,.92)}
-.lnb a{color:var(--dim);font-weight:600}
-/* 홈 히어로 */
-.hero .bg{opacity:.9}
-.hero::after{background:linear-gradient(90deg,var(--bg) 8%,rgba(251,247,244,.9) 40%,rgba(251,247,244,.3) 72%,rgba(251,247,244,.5)),linear-gradient(0deg,var(--bg) 0%,transparent 32%)}
-.hero h1{font-size:60px;line-height:1.3;font-weight:500}
-.hero .tag{letter-spacing:.26em;font-weight:600;font-size:12px}
-.hero .tag::before{height:1px}
-.fan .card{border:7px solid #fff;border-radius:26px;box-shadow:var(--shadow)}
-.fan .c2,.fan .c3{filter:brightness(.97) saturate(.85)}
-.hstats .v{font-family:var(--disp);font-weight:600;font-size:36px;color:var(--ink)}
-.scrolld{border-color:rgba(46,36,40,.25)}
-.scrolld::after{background:var(--pink)}
-/* 흐르는 띠 */
-.marquee{background:var(--tint);color:var(--pink);font-family:var(--disp);font-weight:500;font-style:italic;font-size:25px;letter-spacing:.08em;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.marquee span::after{font-size:12px;font-style:normal;color:var(--pink2)}
-/* 카드 */
-.sec.alt{background:var(--s2)}
-.card{background:#fff;box-shadow:0 6px 24px rgba(120,72,86,.05)}
-a.card:hover,.card.hv:hover{border-color:rgba(189,118,137,.4);box-shadow:var(--shadow)}
-.vt{background-color:var(--s3)}
-.vt .pl,.cover .pl{background:rgba(255,255,255,.94);box-shadow:0 10px 26px rgba(46,36,40,.18)}
-.vt .pl::after,.cover .pl::after{border-left-color:var(--pink)}
-.vc .t{font-weight:600}
-.chip{font-weight:600;letter-spacing:.06em}
-.chip.g{background:var(--s2);color:var(--sub)}
-.kpi .v{font-family:var(--disp);font-weight:600;color:var(--ink)}
-.kpi .ic,.pillar .no,.zz .rk,.press .k{letter-spacing:.24em;font-weight:600}
-.pillar{border-radius:28px}
-.pillar::after{background:linear-gradient(0deg,rgba(52,32,40,.8) 6%,rgba(52,32,40,.18) 55%,transparent)}
-.pillar h3{color:#fff}
-.pillar p{color:rgba(255,255,255,.88)}
-.pillar .no,.pillar .go{color:#f5cfd9}
-.cover{box-shadow:var(--shadow);border-radius:28px}
-.feat h3{font-size:40px}
-.quote{color:var(--ink2);border-left:1.5px solid var(--pink);font-family:var(--serif);font-size:16.5px;line-height:1.85}
-.qa .n{-webkit-text-stroke:1.2px rgba(189,118,137,.35)}
-.ctaband{background:radial-gradient(circle at 88% 12%,rgba(255,255,255,.7),transparent 45%),linear-gradient(120deg,#f4e0e5,#ead0d7 55%,#dcb5c1);color:var(--ink)}
-.ctaband p{opacity:.75}
-.ctaband .btn{background:var(--ink);color:#fff}
-.ctaband .btn:hover{background:#000}
-/* 소개 */
-.profile .ph{border-radius:200px 200px 28px 28px}
-.profile .ph .badge{background:rgba(255,255,255,.88);color:var(--ink)}
-.lead{font-size:26px;line-height:1.6}
-.txt,.prose p{color:var(--ink2);line-height:1.85}
-.tl .y{font-family:var(--disp);font-weight:600;font-size:28px}
-.tl .ev b{font-size:18px}
-.skill .ic,.feature .ic{font-family:var(--disp);font-size:22px;color:var(--pink);font-weight:600}
-.skill h4,.feature h4{font-family:var(--serif);font-weight:500}
-.ck li{color:var(--ink2);border-bottom-color:var(--line)}
-.zz .rk b{color:#fff}
-.zz h3{font-size:32px}
-.feature.hl,.flow .f.hl,.metric.hl{background:linear-gradient(160deg,var(--tint),#fff 70%)}
-.st .dot{background:#fff}
-.ans{background:linear-gradient(120deg,#f4e0e5,#e7c6cf);color:var(--ink)}
-.ans .q{background:#fff}
-.filters button{color:var(--sub);background:#fff}
-.dinfo .note{color:var(--ink2)}
-.tb th{background:var(--s2)}
-/* 푸터 · 기타 */
-.ftr{background:#f3e9e5}
-.ftr h5{letter-spacing:.24em;font-weight:600}
-.totop{background:#fff;box-shadow:0 8px 24px rgba(120,72,86,.15)}
-.totop:hover{color:#fff}
-.modal .x{color:#fff}
-.noimg{background:radial-gradient(circle at 30% 20%,rgba(212,151,167,.35),transparent 55%),linear-gradient(140deg,var(--tint),var(--s2))!important}
-@media (max-width:960px){.hero h1{font-size:40px}.h2{font-size:30px}.phero h1{font-size:34px}.profile .ph{border-radius:160px 160px 24px 24px}}
-@media (max-width:560px){.hero h1{font-size:32px}}
 </style>
 </head>
 <body>
@@ -853,22 +746,22 @@ window.SITE = {
   ],
   "skills": [
    {
-    "ic": "Ⅰ",
+    "ic": "📸",
     "t": "모델링",
     "p": "프로필 · 스냅 · 런웨이 촬영 경험, 콘셉트에 맞는 포즈와 표정 연출"
    },
    {
-    "ic": "Ⅱ",
+    "ic": "🗂️",
     "t": "촬영 기획",
     "p": "장소 · 의상 · 헤어메이크업 · 레퍼런스를 아우르는 기획안 작성"
    },
    {
-    "ic": "Ⅲ",
+    "ic": "📱",
     "t": "콘텐츠 제작",
     "p": "숏폼 챌린지 기획 · 제작, 인스타그램 릴스 · 유튜브 채널 운영"
    },
    {
-    "ic": "Ⅳ",
+    "ic": "🎬",
     "t": "현장 운영",
     "p": "공연 조연출, 무대 보컬 · 퍼포먼스"
    }
@@ -1404,7 +1297,7 @@ window.SITE = {
   var LINKS = list(S.links).map(function(l){ return {k:l[0], u:l[1], label:l[2] || (l[0].charAt(0).toUpperCase()+l[0].slice(1))}; }).filter(function(l){ return l.u; });
   var SNS = LINKS.filter(function(l){ return ICON[l.k]; });
   var HUB = LINKS.filter(function(l){ return !ICON[l.k]; });
-  function snsIcons(cls){ return SNS.map(function(l){ return '<a'+(cls?' class="'+cls+'"':'')+' href="'+at(l.u)+'" target="_blank" rel="noopener" aria-label="'+at(l.label)+'"><img src="https://cdn.simpleicons.org/'+ICON[l.k]+'/8f5f6e" alt=""></a>'; }).join(''); }
+  function snsIcons(cls){ return SNS.map(function(l){ return '<a'+(cls?' class="'+cls+'"':'')+' href="'+at(l.u)+'" target="_blank" rel="noopener" aria-label="'+at(l.label)+'"><img src="https://cdn.simpleicons.org/'+ICON[l.k]+'/ffffff" alt=""></a>'; }).join(''); }
 
   /* ---------------- 카드 ---------------- */
   function nv(a){
